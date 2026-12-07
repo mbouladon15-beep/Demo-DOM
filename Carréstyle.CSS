@@ -1,0 +1,16 @@
+
+.bg{
+    background-color: greenyellow;
+}
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.gap16{
+    gap: 16px;
+}
+.carre{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black 
+}
