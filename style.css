@@ -1,0 +1,11 @@
+.titre{
+    font-family: sans-serif;
+    color: red;
+    text-transform: uppercase;
+    font-size: 64px ;
+}
+
+.d-none{
+    display: none;
+}
+
